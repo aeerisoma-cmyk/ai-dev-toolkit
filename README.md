@@ -28,6 +28,10 @@ python -m unittest discover tests
 
 Token counts are estimates (about 4 characters per token), not exact tokenizer output.
 
+## Also in this repo
+
+- [`tools/devicecheck`](tools/devicecheck): opens a URL on a cloud iOS simulator and Android emulator (run.cloud), captures screenshots and writes a report. Node 20+, 13 tests (`npm test`). Runs on simulators and emulators, not physical devices. The default reviewer is offline pixel heuristics, not AI. The optional LLM reviewer is only tested with a mocked endpoint. One live test run cost under $0.01. Two live-run examples with screenshots are included.
+
 ## License
 
 MIT
