@@ -1,0 +1,20 @@
+# Copy to .github/workflows/devicecheck.yml. Add the repo secret RUN_CLOUD_API_KEY.
+# NOT yet run inside GitHub Actions by the author; the CLI itself was run live.
+name: devicecheck
+on:
+  workflow_dispatch:
+  pull_request:
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: npm i --no-save @run-cloud/sdk
+      - run: node src/cli.js --config devicecheck.config.json --yes --fail-on error --out devicecheck-out
+        env:
+          RUN_CLOUD_API_KEY: ${{ secrets.RUN_CLOUD_API_KEY }}
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: devicecheck-report, path: devicecheck-out }
