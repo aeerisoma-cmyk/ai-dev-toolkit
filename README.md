@@ -30,7 +30,7 @@ Token counts are estimates (about 4 characters per token), not exact tokenizer o
 
 ## Also in this repo
 
-- [`tools/devicecheck`](tools/devicecheck): opens a URL on a cloud iOS simulator and Android emulator (run.cloud), captures screenshots and writes a report. Node 20+, 13 tests (`npm test`). Runs on simulators and emulators, not physical devices. The default reviewer is offline pixel heuristics, not AI. The optional LLM reviewer is only tested with a mocked endpoint. One live test run cost under $0.01. Two live-run examples with screenshots are included.
+- [`tools/devicecheck`](tools/devicecheck): opens URLs on cloud iPhone, iPad and Android simulators/emulators (run.cloud), captures screenshots, runs accessibility-tree checks (small tap targets, unnamed controls, cross-device differences) and writes Markdown, JSON and HTML reports. Node 20+, 31 tests (`npm test`). These are simulators and emulators, not physical devices. The default reviewer is offline pixel heuristics, not AI. The optional LLM reviewer is only tested with a mocked endpoint, never run live. `examples/live-audit` has a real run of 24 captures (8 pages x 3 devices) with screenshots; all live runs together cost about $0.35.
 
 ## License
 
