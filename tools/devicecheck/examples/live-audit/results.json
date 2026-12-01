@@ -1,0 +1,1102 @@
+{
+  "startedAt": "2026-12-01T15:37:40.074Z",
+  "worstCaseUsd": 0.48,
+  "errors": [],
+  "dismissed": {
+    "ios": [
+      "Close"
+    ],
+    "android": [
+      "Use without an account",
+      "No thanks"
+    ]
+  },
+  "results": [
+    {
+      "url": "https://example.com",
+      "metrics": [
+        {
+          "platform": "ios",
+          "nodes": 4,
+          "textNodes": 2,
+          "nodesWithBounds": 4,
+          "interactive": 0,
+          "smallTargets": 0,
+          "smallTargetRatio": 0,
+          "unnamedInteractive": 0,
+          "overflow": 0,
+          "crowded": 0
+        },
+        {
+          "platform": "ipad",
+          "nodes": 8,
+          "textNodes": 3,
+          "nodesWithBounds": 8,
+          "interactive": 3,
+          "smallTargets": 1,
+          "smallTargetRatio": 0.333,
+          "unnamedInteractive": 0,
+          "overflow": 0,
+          "crowded": 0
+        },
+        {
+          "platform": "android",
+          "nodes": 8,
+          "textNodes": 7,
+          "nodesWithBounds": 6,
+          "interactive": 0,
+          "smallTargets": 0,
+          "smallTargetRatio": 0,
+          "unnamedInteractive": 0,
+          "overflow": 0,
+          "crowded": 0
+        }
+      ],
+      "differences": [
+        "small-tap-target appears on ipad (1) but not on ios, android",
+        "interactive element count differs a lot across devices (ios: 0, ipad: 3, android: 0); content or layout may differ"
+      ],
+      "findings": [
+        {
+          "severity": "warn",
+          "platform": "ipad",
+          "check": "small-tap-target",
+          "count": 1,
+          "text": "small-tap-target: 1 element(s). e.g. \"Reload Page\" (30x44pt, below 44pt)"
+        }
+      ],
+      "review": {
+        "mode": "offline-heuristic (not AI)",
+        "findings": [
+          {
+            "severity": "error",
+            "platform": "ios",
+            "text": "page looks blank or still loading (98.9% one color)"
+          },
+          {
+            "severity": "info",
+            "platform": "ios",
+            "text": "1170x2532px, 21 color buckets"
+          },
+          {
+            "severity": "info",
+            "platform": "ipad",
+            "text": "mostly plain background (99%) but 3 text/link elements are on screen, so not blank"
+          },
+          {
+            "severity": "info",
+            "platform": "ipad",
+            "text": "1640x2360px, 18 color buckets"
+          },
+          {
+            "severity": "info",
+            "platform": "android",
+            "text": "1080x2400px, 26 color buckets"
+          }
+        ],
+        "summary": "1 possible issue(s) found by pixel heuristics."
+      },
+      "timings": [
+        {
+          "platform": "ios",
+          "openMs": 533,
+          "treeMs": 1246,
+          "screenshotMs": 811,
+          "retakes": 0
+        },
+        {
+          "platform": "ipad",
+          "openMs": 576,
+          "treeMs": 1460,
+          "screenshotMs": 801,
+          "retakes": 2
+        },
+        {
+          "platform": "android",
+          "openMs": 275,
+          "treeMs": 457,
+          "screenshotMs": 1038,
+          "retakes": 0
+        }
+      ]
+    },
+    {
+      "url": "https://news.ycombinator.com/",
+      "metrics": [
+        {
+          "platform": "ios",
+          "nodes": 96,
+          "textNodes": 94,
+          "nodesWithBounds": 96,
+          "interactive": 55,
+          "smallTargets": 55,
+          "smallTargetRatio": 1,
+          "unnamedInteractive": 9,
+          "overflow": 0,
+          "crowded": 49
+        },
+        {
+          "platform": "ipad",
+          "nodes": 150,
+          "textNodes": 142,
+          "nodesWithBounds": 150,
+          "interactive": 68,
+          "smallTargets": 66,
+          "smallTargetRatio": 0.971,
+          "unnamedInteractive": 4,
+          "overflow": 0,
+          "crowded": 36
+        },
+        {
+          "platform": "android",
+          "nodes": 489,
+          "textNodes": 230,
+          "nodesWithBounds": 453,
+          "interactive": 96,
+          "smallTargets": 96,
+          "smallTargetRatio": 1,
+          "unnamedInteractive": 0,
+          "overflow": 0,
+          "crowded": 93
+        }
+      ],
+      "differences": [
+        "missing-accessible-name appears on ios (9), ipad (4) but not on android"
+      ],
+      "findings": [
+        {
+          "severity": "warn",
+          "platform": "android",
+          "check": "small-tap-target",
+          "count": 96,
+          "text": "small-tap-target: 96 element(s). e.g. \"y18\" (21x20dp, below 48dp); \"Hacker News\" (90x20dp, below 48dp); \"new\" (23x16dp, below 48dp)"
+        },
+        {
+          "severity": "warn",
+          "platform": "android",
+          "check": "crowded-tap-targets",
+          "count": 93,
+          "text": "crowded-tap-targets: 93 element(s). e.g. \"Hacker News\" (small target within 8dp of another small target); \"new\" (small target within 8dp of another small target); \"past\" (small target within 8dp of another small target)"
+        },
+        {
+          "severity": "warn",
+          "platform": "ipad",
+          "check": "small-tap-target",
+          "count": 66,
+          "text": "small-tap-target: 66 element(s). e.g. \"Reload Page\" (30x44pt, below 44pt); \"0\" (397x32pt, below 44pt); \"Close\" (32x32pt, below 44pt)"
+        },
+        {
+          "severity": "warn",
+          "platform": "ios",
+          "check": "small-tap-target",
+          "count": 55,
+          "text": "small-tap-target: 55 element(s). e.g. \"Hacker News\" (111x20pt, below 44pt); \"login\" (29x16pt, below 44pt); unlabeled link (20x20pt, below 44pt)"
+        },
+        {
+          "severity": "warn",
+          "platform": "ios",
+          "check": "crowded-tap-targets",
+          "count": 49,
+          "text": "crowded-tap-targets: 49 element(s). e.g. \"Hacker News\" (small target within 8pt of another small target); \"new\" (small target within 8pt of another small target); \"past\" (small target within 8pt of another small target)"
+        },
+        {
+          "severity": "warn",
+          "platform": "ipad",
+          "check": "crowded-tap-targets",
+          "count": 36,
+          "text": "crowded-tap-targets: 36 element(s). e.g. \"0\" (small target within 8pt of another small target); \"Close\" (small target within 8pt of another small target); \"1\" (small target within 8pt of another small target)"
+        },
+        {
+          "severity": "warn",
+          "platform": "ios",
+          "check": "missing-accessible-name",
+          "count": 9,
+          "text": "missing-accessible-name: 9 element(s). e.g. unlabeled link (link has no label for screen readers); unlabeled link (link has no label for screen readers); unlabeled link (link has no label for screen readers)"
+        },
+        {
+          "severity": "warn",
+          "platform": "ipad",
+          "check": "missing-accessible-name",
+          "count": 4,
+          "text": "missing-accessible-name: 4 element(s). e.g. unlabeled link (link has no label for screen readers); unlabeled link (link has no label for screen readers); unlabeled link (link has no label for screen readers)"
+        }
+      ],
+      "review": {
+        "mode": "offline-heuristic (not AI)",
+        "findings": [
+          {
+            "severity": "info",
+            "platform": "ios",
+            "text": "1170x2532px, 47 color buckets"
+          },
+          {
+            "severity": "info",
+            "platform": "ipad",
+            "text": "1640x2360px, 45 color buckets"
+          },
+          {
+            "severity": "info",
+            "platform": "android",
+            "text": "1080x2400px, 60 color buckets"
+          }
+        ],
+        "summary": "No pixel-level problems detected. This check cannot judge layout or text."
+      },
+      "timings": [
+        {
+          "platform": "ios",
+          "openMs": 425,
+          "treeMs": 1488,
+          "screenshotMs": 903,
+          "retakes": 0
+        },
+        {
+          "platform": "ipad",
+          "openMs": 436,
+          "treeMs": 2112,
+          "screenshotMs": 954,
+          "retakes": 0
+        },
+        {
+          "platform": "android",
+          "openMs": 300,
+          "treeMs": 665,
+          "screenshotMs": 1228,
+          "retakes": 0
+        }
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Main_Page",
+      "metrics": [
+        {
+          "platform": "ios",
+          "nodes": 38,
+          "textNodes": 33,
+          "nodesWithBounds": 38,
+          "interactive": 16,
+          "smallTargets": 11,
+          "smallTargetRatio": 0.688,
+          "unnamedInteractive": 1,
+          "overflow": 0,
+          "crowded": 3
+        },
+        {
+          "platform": "ipad",
+          "nodes": 138,
+          "textNodes": 117,
+          "nodesWithBounds": 138,
+          "interactive": 72,
+          "smallTargets": 66,
+          "smallTargetRatio": 0.917,
+          "unnamedInteractive": 0,
+          "overflow": 0,
+          "crowded": 39
+        },
+        {
+          "platform": "android",
+          "nodes": 489,
+          "textNodes": 251,
+          "nodesWithBounds": 91,
+          "interactive": 20,
+          "smallTargets": 19,
+          "smallTargetRatio": 0.95,
+          "unnamedInteractive": 0,
+          "overflow": 0,
+          "crowded": 6
+        }
+      ],
+      "differences": [
+        "missing-accessible-name appears on ios (1) but not on ipad, android",
+        "interactive element count differs a lot across devices (ios: 16, ipad: 72, android: 20); content or layout may differ"
+      ],
+      "findings": [
+        {
+          "severity": "warn",
+          "platform": "ipad",
+          "check": "small-tap-target",
+          "count": 66,
+          "text": "small-tap-target: 66 element(s). e.g. \"Reload Page\" (30x44pt, below 44pt); \"0\" (263x32pt, below 44pt); \"0\" (264x32pt, below 44pt)"
+        },
+        {
+          "severity": "warn",
+          "platform": "ipad",
+          "check": "crowded-tap-targets",
+          "count": 39,
+          "text": "crowded-tap-targets: 39 element(s). e.g. \"0\" (small target within 8pt of another small target); \"0\" (small target within 8pt of another small target); \"Close\" (small target within 8pt of another small target)"
+        },
+        {
+          "severity": "warn",
+          "platform": "android",
+          "check": "small-tap-target",
+          "count": 19,
+          "text": "small-tap-target: 19 element(s). e.g. \"main menu input\" (34x45dp, below 48dp); \"Wikipedia\" (142x24dp, below 48dp); \"Search\" (45x45dp, below 48dp)"
+        },
+        {
+          "severity": "warn",
+          "platform": "ios",
+          "check": "small-tap-target",
+          "count": 11,
+          "text": "small-tap-target: 11 element(s). e.g. \"Wikipedia\" (140x22pt, below 44pt); \"free\" (28x20pt, below 44pt); \"anyone can edit\" (111x20pt, below 44pt)"
+        },
+        {
+          "severity": "warn",
+          "platform": "android",
+          "check": "crowded-tap-targets",
+          "count": 6,
+          "text": "crowded-tap-targets: 6 element(s). e.g. \"Search\" (small target within 8dp of another small target); \"User menu\" (small target within 8dp of another small target); \"252,394\" (small target within 8dp of another small target)"
+        },
+        {
+          "severity": "warn",
+          "platform": "ios",
+          "check": "crowded-tap-targets",
+          "count": 3,
+          "text": "crowded-tap-targets: 3 element(s). e.g. \"amateur\" (small target within 8pt of another small target); \"Lancashire\" (small target within 8pt of another small target); \"first-class cricket\" (small target within 8pt of another small target)"
+        },
+        {
+          "severity": "warn",
+          "platform": "ios",
+          "check": "missing-accessible-name",
+          "count": 1,
+          "text": "missing-accessible-name: 1 element(s). e.g. unlabeled button (button has no label for screen readers)"
+        }
+      ],
+      "review": {
+        "mode": "offline-heuristic (not AI)",
+        "findings": [
+          {
+            "severity": "info",
+            "platform": "ios",
+            "text": "1170x2532px, 106 color buckets"
+          },
+          {
+            "severity": "info",
+            "platform": "ipad",
+            "text": "1640x2360px, 182 color buckets"
+          },
+          {
+            "severity": "info",
+            "platform": "android",
+            "text": "1080x2400px, 97 color buckets"
+          }
+        ],
+        "summary": "No pixel-level problems detected. This check cannot judge layout or text."
+      },
+      "timings": [
+        {
+          "platform": "ios",
+          "openMs": 484,
+          "treeMs": 1372,
+          "screenshotMs": 1041,
+          "retakes": 0
+        },
+        {
+          "platform": "ipad",
+          "openMs": 699,
+          "treeMs": 2381,
+          "screenshotMs": 872,
+          "retakes": 0
+        },
+        {
+          "platform": "android",
+          "openMs": 322,
+          "treeMs": 896,
+          "screenshotMs": 1256,
+          "retakes": 0
+        }
+      ]
+    },
+    {
+      "url": "https://www.python.org/",
+      "metrics": [
+        {
+          "platform": "ios",
+          "nodes": 19,
+          "textNodes": 16,
+          "nodesWithBounds": 19,
+          "interactive": 13,
+          "smallTargets": 10,
+          "smallTargetRatio": 0.769,
+          "unnamedInteractive": 0,
+          "overflow": 0,
+          "crowded": 0
+        },
+        {
+          "platform": "ipad",
+          "nodes": 81,
+          "textNodes": 70,
+          "nodesWithBounds": 81,
+          "interactive": 24,
+          "smallTargets": 17,
+          "smallTargetRatio": 0.708,
+          "unnamedInteractive": 0,
+          "overflow": 9,
+          "crowded": 5
+        },
+        {
+          "platform": "android",
+          "nodes": 489,
+          "textNodes": 210,
+          "nodesWithBounds": 43,
+          "interactive": 13,
+          "smallTargets": 12,
+          "smallTargetRatio": 0.923,
+          "unnamedInteractive": 0,
+          "overflow": 0,
+          "crowded": 9
+        }
+      ],
+      "differences": [
+        "horizontal-overflow appears on ipad (9) but not on ios, android",
+        "crowded-tap-targets appears on ipad (5), android (9) but not on ios"
+      ],
+      "findings": [
+        {
+          "severity": "warn",
+          "platform": "ipad",
+          "check": "small-tap-target",
+          "count": 17,
+          "text": "small-tap-target: 17 element(s). e.g. \"Reload Page\" (30x44pt, below 44pt); \"0\" (197x32pt, below 44pt); \"0\" (197x32pt, below 44pt)"
+        },
+        {
+          "severity": "warn",
+          "platform": "android",
+          "check": "small-tap-target",
+          "count": 12,
+          "text": "small-tap-target: 12 element(s). e.g. \"Skip to content\" (24x98dp, below 48dp); \"Python\" (412x44dp, below 48dp); \"PSF\" (412x44dp, below 48dp)"
+        },
+        {
+          "severity": "warn",
+          "platform": "ios",
+          "check": "small-tap-target",
+          "count": 10,
+          "text": "small-tap-target: 10 element(s). e.g. \"Python\" (50x20pt, below 44pt); \"PSF\" (26x20pt, below 44pt); \"Docs\" (34x20pt, below 44pt)"
+        },
+        {
+          "severity": "warn",
+          "platform": "ipad",
+          "check": "horizontal-overflow",
+          "count": 9,
+          "text": "horizontal-overflow: 9 element(s). e.g. \"# For loop on a list\" (extends 169pt past the screen edge (verify: may be inside a horizontally scrollable area)); \">>>\" (extends 15pt past the screen edge (verify: may be inside a horizontally scrollable area)); \">>>\" (extends 15pt past the screen edge (verify: may be inside a horizontally scrollable area))"
+        },
+        {
+          "severity": "warn",
+          "platform": "android",
+          "check": "crowded-tap-targets",
+          "count": 9,
+          "text": "crowded-tap-targets: 9 element(s). e.g. \"Skip to content\" (small target within 8dp of another small target); \"Python\" (small target within 8dp of another small target); \"PSF\" (small target within 8dp of another small target)"
+        },
+        {
+          "severity": "warn",
+          "platform": "ipad",
+          "check": "crowded-tap-targets",
+          "count": 5,
+          "text": "crowded-tap-targets: 5 element(s). e.g. \"0\" (small target within 8pt of another small target); \"0\" (small target within 8pt of another small target); \"0\" (small target within 8pt of another small target)"
+        }
+      ],
+      "review": {
+        "mode": "offline-heuristic (not AI)",
+        "findings": [
+          {
+            "severity": "info",
+            "platform": "ios",
+            "text": "1170x2532px, 136 color buckets"
+          },
+          {
+            "severity": "info",
+            "platform": "ipad",
+            "text": "1640x2360px, 170 color buckets"
+          },
+          {
+            "severity": "info",
+            "platform": "android",
+            "text": "1080x2400px, 103 color buckets"
+          }
+        ],
+        "summary": "No pixel-level problems detected. This check cannot judge layout or text."
+      },
+      "timings": [
+        {
+          "platform": "ios",
+          "openMs": 524,
+          "treeMs": 1087,
+          "screenshotMs": 661,
+          "retakes": 0
+        },
+        {
+          "platform": "ipad",
+          "openMs": 401,
+          "treeMs": 1906,
+          "screenshotMs": 759,
+          "retakes": 0
+        },
+        {
+          "platform": "android",
+          "openMs": 293,
+          "treeMs": 637,
+          "screenshotMs": 1119,
+          "retakes": 0
+        }
+      ]
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/",
+      "metrics": [
+        {
+          "platform": "ios",
+          "nodes": 26,
+          "textNodes": 19,
+          "nodesWithBounds": 26,
+          "interactive": 13,
+          "smallTargets": 10,
+          "smallTargetRatio": 0.769,
+          "unnamedInteractive": 0,
+          "overflow": 0,
+          "crowded": 5
+        },
+        {
+          "platform": "ipad",
+          "nodes": 38,
+          "textNodes": 22,
+          "nodesWithBounds": 38,
+          "interactive": 26,
+          "smallTargets": 19,
+          "smallTargetRatio": 0.731,
+          "unnamedInteractive": 0,
+          "overflow": 0,
+          "crowded": 8
+        },
+        {
+          "platform": "android",
+          "nodes": 341,
+          "textNodes": 124,
+          "nodesWithBounds": 51,
+          "interactive": 15,
+          "smallTargets": 13,
+          "smallTargetRatio": 0.867,
+          "unnamedInteractive": 0,
+          "overflow": 0,
+          "crowded": 11
+        }
+      ],
+      "differences": [],
+      "findings": [
+        {
+          "severity": "warn",
+          "platform": "ipad",
+          "check": "small-tap-target",
+          "count": 19,
+          "text": "small-tap-target: 19 element(s). e.g. \"Reload Page\" (30x44pt, below 44pt); \"0\" (157x32pt, below 44pt); \"0\" (157x32pt, below 44pt)"
+        },
+        {
+          "severity": "warn",
+          "platform": "android",
+          "check": "small-tap-target",
+          "count": 13,
+          "text": "small-tap-target: 13 element(s). e.g. \"MDN\" (100x41dp, below 48dp); \"Search the site\" (81x34dp, below 48dp); \"Toggle navigation\" (47x47dp, below 48dp)"
+        },
+        {
+          "severity": "warn",
+          "platform": "android",
+          "check": "crowded-tap-targets",
+          "count": 11,
+          "text": "crowded-tap-targets: 11 element(s). e.g. \"MDN\" (small target within 8dp of another small target); \"MDN\" (small target within 8dp of another small target); \"Search the site\" (small target within 8dp of another small target)"
+        },
+        {
+          "severity": "warn",
+          "platform": "ios",
+          "check": "small-tap-target",
+          "count": 10,
+          "text": "small-tap-target: 10 element(s). e.g. \"MDN\" (84x25pt, below 44pt); \"Search the site\" (81x35pt, below 44pt); \"MDN\" (38x21pt, below 44pt)"
+        },
+        {
+          "severity": "warn",
+          "platform": "ipad",
+          "check": "crowded-tap-targets",
+          "count": 8,
+          "text": "crowded-tap-targets: 8 element(s). e.g. \"0\" (small target within 8pt of another small target); \"0\" (small target within 8pt of another small target); \"0\" (small target within 8pt of another small target)"
+        },
+        {
+          "severity": "warn",
+          "platform": "ios",
+          "check": "crowded-tap-targets",
+          "count": 5,
+          "text": "crowded-tap-targets: 5 element(s). e.g. \"Search the site\" (small target within 8pt of another small target); \"Switch color theme\" (small target within 8pt of another small target); \"English (US)\" (small target within 8pt of another small target)"
+        }
+      ],
+      "review": {
+        "mode": "offline-heuristic (not AI)",
+        "findings": [
+          {
+            "severity": "info",
+            "platform": "ios",
+            "text": "1170x2532px, 94 color buckets"
+          },
+          {
+            "severity": "info",
+            "platform": "ipad",
+            "text": "1640x2360px, 104 color buckets"
+          },
+          {
+            "severity": "info",
+            "platform": "android",
+            "text": "1080x2400px, 98 color buckets"
+          }
+        ],
+        "summary": "No pixel-level problems detected. This check cannot judge layout or text."
+      },
+      "timings": [
+        {
+          "platform": "ios",
+          "openMs": 398,
+          "treeMs": 1056,
+          "screenshotMs": 645,
+          "retakes": 0
+        },
+        {
+          "platform": "ipad",
+          "openMs": 412,
+          "treeMs": 1925,
+          "screenshotMs": 726,
+          "retakes": 0
+        },
+        {
+          "platform": "android",
+          "openMs": 328,
+          "treeMs": 892,
+          "screenshotMs": 1037,
+          "retakes": 0
+        }
+      ]
+    },
+    {
+      "url": "https://lite.cnn.com/",
+      "metrics": [
+        {
+          "platform": "ios",
+          "nodes": 20,
+          "textNodes": 16,
+          "nodesWithBounds": 20,
+          "interactive": 8,
+          "smallTargets": 7,
+          "smallTargetRatio": 0.875,
+          "unnamedInteractive": 0,
+          "overflow": 0,
+          "crowded": 3
+        },
+        {
+          "platform": "ipad",
+          "nodes": 35,
+          "textNodes": 23,
+          "nodesWithBounds": 35,
+          "interactive": 28,
+          "smallTargets": 26,
+          "smallTargetRatio": 0.929,
+          "unnamedInteractive": 0,
+          "overflow": 0,
+          "crowded": 7
+        },
+        {
+          "platform": "android",
+          "nodes": 456,
+          "textNodes": 129,
+          "nodesWithBounds": 90,
+          "interactive": 20,
+          "smallTargets": 13,
+          "smallTargetRatio": 0.65,
+          "unnamedInteractive": 0,
+          "overflow": 0,
+          "crowded": 6
+        }
+      ],
+      "differences": [
+        "interactive element count differs a lot across devices (ios: 8, ipad: 28, android: 20); content or layout may differ"
+      ],
+      "findings": [
+        {
+          "severity": "warn",
+          "platform": "ipad",
+          "check": "small-tap-target",
+          "count": 26,
+          "text": "small-tap-target: 26 element(s). e.g. \"Reload Page\" (30x44pt, below 44pt); \"0\" (130x32pt, below 44pt); \"0\" (130x32pt, below 44pt)"
+        },
+        {
+          "severity": "warn",
+          "platform": "android",
+          "check": "small-tap-target",
+          "count": 13,
+          "text": "small-tap-target: 13 element(s). e.g. \"CNN\" (35x20dp, below 48dp); \"US space companies are going abroad to …\" (293x39dp, below 48dp); \"Rihanna speaks about ‘terrifying’ shoot…\" (317x38dp, below 48dp)"
+        },
+        {
+          "severity": "warn",
+          "platform": "ios",
+          "check": "small-tap-target",
+          "count": 7,
+          "text": "small-tap-target: 7 element(s). e.g. \"CNN\" (35x20pt, below 44pt); \"Privacy Policy\" (89x17pt, below 44pt); \"List of Partners (vendors)\" (160x17pt, below 44pt)"
+        },
+        {
+          "severity": "warn",
+          "platform": "ipad",
+          "check": "crowded-tap-targets",
+          "count": 7,
+          "text": "crowded-tap-targets: 7 element(s). e.g. \"0\" (small target within 8pt of another small target); \"0\" (small target within 8pt of another small target); \"0\" (small target within 8pt of another small target)"
+        },
+        {
+          "severity": "warn",
+          "platform": "android",
+          "check": "crowded-tap-targets",
+          "count": 6,
+          "text": "crowded-tap-targets: 6 element(s). e.g. \"Israel likely committed war crimes in L…\" (small target within 8dp of another small target); \"List of Partners (vendors)\" (small target within 8dp of another small target); \"This island paradise lives up to the hy…\" (small target within 8dp of another small target)"
+        },
+        {
+          "severity": "warn",
+          "platform": "ios",
+          "check": "crowded-tap-targets",
+          "count": 3,
+          "text": "crowded-tap-targets: 3 element(s). e.g. \"Show Purposes, Opens the preference cen…\" (small target within 8pt of another small target); \"This island paradise lives up to the hy…\" (small target within 8pt of another small target); \"‘Slopaganda’ is Oxford’s Word of the Ye…\" (small target within 8pt of another small target)"
+        }
+      ],
+      "review": {
+        "mode": "offline-heuristic (not AI)",
+        "findings": [
+          {
+            "severity": "info",
+            "platform": "ios",
+            "text": "1170x2532px, 21 color buckets"
+          },
+          {
+            "severity": "info",
+            "platform": "ipad",
+            "text": "1640x2360px, 26 color buckets"
+          },
+          {
+            "severity": "info",
+            "platform": "android",
+            "text": "1080x2400px, 31 color buckets"
+          }
+        ],
+        "summary": "No pixel-level problems detected. This check cannot judge layout or text."
+      },
+      "timings": [
+        {
+          "platform": "ios",
+          "openMs": 775,
+          "treeMs": 1447,
+          "screenshotMs": 630,
+          "retakes": 0
+        },
+        {
+          "platform": "ipad",
+          "openMs": 394,
+          "treeMs": 1771,
+          "screenshotMs": 695,
+          "retakes": 0
+        },
+        {
+          "platform": "android",
+          "openMs": 299,
+          "treeMs": 664,
+          "screenshotMs": 1209,
+          "retakes": 0
+        }
+      ]
+    },
+    {
+      "url": "https://httpbin.org/forms/post",
+      "metrics": [
+        {
+          "platform": "ios",
+          "nodes": 22,
+          "textNodes": 13,
+          "nodesWithBounds": 22,
+          "interactive": 7,
+          "smallTargets": 7,
+          "smallTargetRatio": 1,
+          "unnamedInteractive": 0,
+          "overflow": 0,
+          "crowded": 2
+        },
+        {
+          "platform": "ipad",
+          "nodes": 41,
+          "textNodes": 17,
+          "nodesWithBounds": 41,
+          "interactive": 22,
+          "smallTargets": 20,
+          "smallTargetRatio": 0.909,
+          "unnamedInteractive": 0,
+          "overflow": 0,
+          "crowded": 8
+        },
+        {
+          "platform": "android",
+          "nodes": 41,
+          "textNodes": 5,
+          "nodesWithBounds": 41,
+          "interactive": 13,
+          "smallTargets": 13,
+          "smallTargetRatio": 1,
+          "unnamedInteractive": 4,
+          "overflow": 0,
+          "crowded": 5
+        }
+      ],
+      "differences": [
+        "missing-accessible-name appears on android (4) but not on ios, ipad",
+        "interactive element count differs a lot across devices (ios: 7, ipad: 22, android: 13); content or layout may differ"
+      ],
+      "findings": [
+        {
+          "severity": "warn",
+          "platform": "ipad",
+          "check": "small-tap-target",
+          "count": 20,
+          "text": "small-tap-target: 20 element(s). e.g. \"Reload Page\" (30x44pt, below 44pt); \"0\" (111x32pt, below 44pt); \"0\" (111x32pt, below 44pt)"
+        },
+        {
+          "severity": "warn",
+          "platform": "android",
+          "check": "small-tap-target",
+          "count": 13,
+          "text": "small-tap-target: 13 element(s). e.g. unlabeled text-field (81x9dp, below 48dp); unlabeled text-field (81x10dp, below 48dp); unlabeled text-field (81x10dp, below 48dp)"
+        },
+        {
+          "severity": "warn",
+          "platform": "ipad",
+          "check": "crowded-tap-targets",
+          "count": 8,
+          "text": "crowded-tap-targets: 8 element(s). e.g. \"0\" (small target within 8pt of another small target); \"0\" (small target within 8pt of another small target); \"0\" (small target within 8pt of another small target)"
+        },
+        {
+          "severity": "warn",
+          "platform": "ios",
+          "check": "small-tap-target",
+          "count": 7,
+          "text": "small-tap-target: 7 element(s). e.g. \"Customer name:\" (63x9pt, below 44pt); \"Telephone:\" (63x9pt, below 44pt); \"E-mail address:\" (63x9pt, below 44pt)"
+        },
+        {
+          "severity": "warn",
+          "platform": "android",
+          "check": "crowded-tap-targets",
+          "count": 5,
+          "text": "crowded-tap-targets: 5 element(s). e.g. unlabeled text-field (small target within 8dp of another small target); unlabeled text-field (small target within 8dp of another small target); unlabeled text-field (small target within 8dp of another small target)"
+        },
+        {
+          "severity": "warn",
+          "platform": "android",
+          "check": "missing-accessible-name",
+          "count": 4,
+          "text": "missing-accessible-name: 4 element(s). e.g. unlabeled text-field (text-field has no label for screen readers); unlabeled text-field (text-field has no label for screen readers); unlabeled text-field (text-field has no label for screen readers)"
+        },
+        {
+          "severity": "warn",
+          "platform": "ios",
+          "check": "crowded-tap-targets",
+          "count": 2,
+          "text": "crowded-tap-targets: 2 element(s). e.g. \"Medium\" (small target within 8pt of another small target); \"Large\" (small target within 8pt of another small target)"
+        }
+      ],
+      "review": {
+        "mode": "offline-heuristic (not AI)",
+        "findings": [
+          {
+            "severity": "info",
+            "platform": "ios",
+            "text": "mostly plain background (99%) but 13 text/link elements are on screen, so not blank"
+          },
+          {
+            "severity": "info",
+            "platform": "ios",
+            "text": "1170x2532px, 17 color buckets"
+          },
+          {
+            "severity": "info",
+            "platform": "ipad",
+            "text": "mostly plain background (96%) but 17 text/link elements are on screen, so not blank"
+          },
+          {
+            "severity": "info",
+            "platform": "ipad",
+            "text": "1640x2360px, 20 color buckets"
+          },
+          {
+            "severity": "info",
+            "platform": "android",
+            "text": "mostly plain background (91%) but 5 text/link elements are on screen, so not blank"
+          },
+          {
+            "severity": "info",
+            "platform": "android",
+            "text": "1080x2400px, 27 color buckets"
+          }
+        ],
+        "summary": "No pixel-level problems detected. This check cannot judge layout or text."
+      },
+      "timings": [
+        {
+          "platform": "ios",
+          "openMs": 465,
+          "treeMs": 1183,
+          "screenshotMs": 443,
+          "retakes": 2
+        },
+        {
+          "platform": "ipad",
+          "openMs": 417,
+          "treeMs": 1643,
+          "screenshotMs": 532,
+          "retakes": 0
+        },
+        {
+          "platform": "android",
+          "openMs": 279,
+          "treeMs": 977,
+          "screenshotMs": 728,
+          "retakes": 0
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/aeerisoma-cmyk/ai-dev-toolkit",
+      "metrics": [
+        {
+          "platform": "ios",
+          "nodes": 48,
+          "textNodes": 39,
+          "nodesWithBounds": 48,
+          "interactive": 27,
+          "smallTargets": 27,
+          "smallTargetRatio": 1,
+          "unnamedInteractive": 0,
+          "overflow": 0,
+          "crowded": 6
+        },
+        {
+          "platform": "ipad",
+          "nodes": 92,
+          "textNodes": 71,
+          "nodesWithBounds": 92,
+          "interactive": 57,
+          "smallTargets": 55,
+          "smallTargetRatio": 0.965,
+          "unnamedInteractive": 0,
+          "overflow": 0,
+          "crowded": 19
+        },
+        {
+          "platform": "android",
+          "nodes": 297,
+          "textNodes": 104,
+          "nodesWithBounds": 136,
+          "interactive": 29,
+          "smallTargets": 29,
+          "smallTargetRatio": 1,
+          "unnamedInteractive": 0,
+          "overflow": 0,
+          "crowded": 13
+        }
+      ],
+      "differences": [
+        "interactive element count differs a lot across devices (ios: 27, ipad: 57, android: 29); content or layout may differ"
+      ],
+      "findings": [
+        {
+          "severity": "warn",
+          "platform": "ipad",
+          "check": "small-tap-target",
+          "count": 55,
+          "text": "small-tap-target: 55 element(s). e.g. \"Reload Page\" (30x44pt, below 44pt); \"0\" (100x32pt, below 44pt); \"0\" (100x32pt, below 44pt)"
+        },
+        {
+          "severity": "warn",
+          "platform": "android",
+          "check": "small-tap-target",
+          "count": 29,
+          "text": "small-tap-target: 29 element(s). e.g. \"Toggle navigation\" (25x34dp, below 48dp); \"Homepage\" (25x26dp, below 48dp); \"Sign in\" (43x34dp, below 48dp)"
+        },
+        {
+          "severity": "warn",
+          "platform": "ios",
+          "check": "small-tap-target",
+          "count": 27,
+          "text": "small-tap-target: 27 element(s). e.g. \"Homepage\" (25x24pt, below 44pt); \"Sign in\" (47x19pt, below 44pt); \"Toggle navigation\" (24x32pt, below 44pt)"
+        },
+        {
+          "severity": "warn",
+          "platform": "ipad",
+          "check": "crowded-tap-targets",
+          "count": 19,
+          "text": "crowded-tap-targets: 19 element(s). e.g. \"0\" (small target within 8pt of another small target); \"0\" (small target within 8pt of another small target); \"0\" (small target within 8pt of another small target)"
+        },
+        {
+          "severity": "warn",
+          "platform": "android",
+          "check": "crowded-tap-targets",
+          "count": 13,
+          "text": "crowded-tap-targets: 13 element(s). e.g. \"Code\" (small target within 8dp of another small target); \"Issues\" (small target within 8dp of another small target); \"Pull requests\" (small target within 8dp of another small target)"
+        },
+        {
+          "severity": "warn",
+          "platform": "ios",
+          "check": "crowded-tap-targets",
+          "count": 6,
+          "text": "crowded-tap-targets: 6 element(s). e.g. \"Sign in\" (small target within 8pt of another small target); \"Toggle navigation\" (small target within 8pt of another small target); \"Star (0)\" (small target within 8pt of another small target)"
+        }
+      ],
+      "review": {
+        "mode": "offline-heuristic (not AI)",
+        "findings": [
+          {
+            "severity": "info",
+            "platform": "ios",
+            "text": "mostly plain background (88%) but 39 text/link elements are on screen, so not blank"
+          },
+          {
+            "severity": "info",
+            "platform": "ios",
+            "text": "1170x2532px, 59 color buckets"
+          },
+          {
+            "severity": "info",
+            "platform": "ipad",
+            "text": "mostly plain background (87%) but 71 text/link elements are on screen, so not blank"
+          },
+          {
+            "severity": "info",
+            "platform": "ipad",
+            "text": "1640x2360px, 60 color buckets"
+          },
+          {
+            "severity": "info",
+            "platform": "android",
+            "text": "1080x2400px, 57 color buckets"
+          }
+        ],
+        "summary": "No pixel-level problems detected. This check cannot judge layout or text."
+      },
+      "timings": [
+        {
+          "platform": "ios",
+          "openMs": 419,
+          "treeMs": 1296,
+          "screenshotMs": 598,
+          "retakes": 0
+        },
+        {
+          "platform": "ipad",
+          "openMs": 425,
+          "treeMs": 1932,
+          "screenshotMs": 772,
+          "retakes": 0
+        },
+        {
+          "platform": "android",
+          "openMs": 269,
+          "treeMs": 795,
+          "screenshotMs": 931,
+          "retakes": 0
+        }
+      ]
+    }
+  ]
+}
