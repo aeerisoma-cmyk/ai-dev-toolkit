@@ -1,0 +1,12 @@
+{
+  "name": "devicecheck",
+  "version": "0.1.0",
+  "description": "Open a URL on a cloud iOS simulator and Android emulator (run.cloud), capture screenshots, and get a cross-device audit from an AI reviewer.",
+  "type": "module",
+  "bin": { "devicecheck": "./src/cli.js" },
+  "scripts": { "test": "node --test test/*.test.js" },
+  "engines": { "node": ">=20" },
+  "peerDependencies": { "@run-cloud/sdk": "*" },
+  "peerDependenciesMeta": { "@run-cloud/sdk": { "optional": true } },
+  "license": "MIT"
+}
