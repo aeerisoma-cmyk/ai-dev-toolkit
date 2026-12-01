@@ -20,7 +20,8 @@ export class OfflineReviewer {
         findings.push({ severity: "info", platform: s.platform, text: `${st.width}x${st.height}; pixel format not analyzable offline` });
         continue;
       }
-      if (st.dominantRatio > 0.97) findings.push({ severity: "error", platform: s.platform, text: `page looks blank or still loading (${(st.dominantRatio * 100).toFixed(1)}% one color)` });
+      if (st.dominantRatio > 0.85 && s.textNodes >= 3) findings.push({ severity: "info", platform: s.platform, text: `mostly plain background (${(st.dominantRatio * 100).toFixed(0)}%) but ${s.textNodes} text/link elements are on screen, so not blank` });
+      else if (st.dominantRatio > 0.97) findings.push({ severity: "error", platform: s.platform, text: `page looks blank or still loading (${(st.dominantRatio * 100).toFixed(1)}% one color)` });
       else if (st.dominantRatio > 0.85) findings.push({ severity: "warn", platform: s.platform, text: `very little content on screen (${(st.dominantRatio * 100).toFixed(0)}% one color)` });
       if (st.darkRatio > 0.9) findings.push({ severity: "warn", platform: s.platform, text: "screen is almost entirely dark; check dark-mode contrast" });
       findings.push({ severity: "info", platform: s.platform, text: `${st.width}x${st.height}px, ${st.distinctColors} color buckets` });
