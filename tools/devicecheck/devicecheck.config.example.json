@@ -1,0 +1,9 @@
+{
+  "urls": ["https://example.com", "https://news.ycombinator.com/"],
+  "platforms": ["ios", "ipad", "android"],
+  "hardTimeout": "5m",
+  "maxSpend": 0.3,
+  "reviewer": "offline",
+  "failOn": "error",
+  "thresholds": { "iosMinTarget": 44, "androidMinTargetDp": 48, "androidDensity": 2.625 }
+}
