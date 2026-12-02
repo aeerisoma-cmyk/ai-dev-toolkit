@@ -34,6 +34,7 @@ Token counts are estimates (about 4 characters per token), not exact tokenizer o
 
 - **devicecheck now lives in its own repo: https://github.com/aeerisoma-cmyk/devicecheck** (polished README, demo, CI). The copy in [`tools/devicecheck`](tools/devicecheck) is the older snapshot.
 - **replytriage is its own repo: https://github.com/aeerisoma-cmyk/replytriage** sorts replies to outreach email (interested, review copy, no thanks, opt-out, bounce, out of office) and keeps an opt-out list. Python standard library only, 22 tests, optional LLM mode.
+- **shorts-linter is its own repo: https://github.com/aeerisoma-cmyk/shorts-linter** scores a YouTube Short script before you record it (hook, pacing, weak claims). It has a clickable web app (live demo: https://aeerisoma-cmyk.github.io/shorts-linter/), a CLI and 18 tests. Node, zero dependencies.
 - [`tools/devicecheck`](tools/devicecheck): opens URLs on cloud iPhone, iPad and Android simulators/emulators (run.cloud), captures screenshots, runs accessibility-tree checks (small tap targets, unnamed controls, cross-device differences) and writes Markdown, JSON and HTML reports. Node 20+, 31 tests (`npm test`). These are simulators and emulators, not physical devices. The default reviewer is offline pixel heuristics, not AI. The optional LLM reviewer is only tested with a mocked endpoint, never run live. `examples/live-audit` has a real run of 24 captures (8 pages x 3 devices) with screenshots; all live runs together cost about $0.35.
 
 ## License
