@@ -10,7 +10,7 @@ Small Python command-line helpers for working with LLMs. Standard library only, 
 | `ai_toolkit/csv_to_jsonl.py` | Convert a CSV of prompt/response pairs into chat JSONL |
 | `ai_toolkit/jsonl_dedupe.py` | Remove duplicate examples from a chat JSONL file (reports invalid lines) |
 | `ai_toolkit/prompt_template.py` | Fill `{{placeholders}}` in prompt templates and fail on missing values |
-| `ai_toolkit/json_repair.py` | Pull valid JSON out of messy LLM output (prose, code fences, trailing commas, single quotes, comments, truncated replies) |
+| `ai_toolkit/defluff.py` | DeFluff: strip the fluff from LLM replies and pull out the valid JSON (prose, code fences, trailing commas, single quotes, comments, truncated replies) |
 
 ## Usage
 
@@ -21,7 +21,7 @@ python -m ai_toolkit.jsonl_check train.jsonl
 python -m ai_toolkit.csv_to_jsonl pairs.csv train.jsonl --system "Be brief."
 python -m ai_toolkit.jsonl_dedupe train.jsonl train.dedup.jsonl --ignore-case
 python -m ai_toolkit.prompt_template template.txt --values '{"name": "Sam"}'
-python -m ai_toolkit.json_repair reply.txt --compact
+python -m ai_toolkit.defluff reply.txt --compact
 ```
 
 ## Tests
