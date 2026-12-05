@@ -1,5 +1,5 @@
 import unittest
-from ai_toolkit.json_repair import repair
+from ai_toolkit.defluff import repair
 
 
 class RepairTests(unittest.TestCase):
