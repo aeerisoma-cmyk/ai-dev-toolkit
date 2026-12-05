@@ -1,12 +1,12 @@
-"""Pull valid JSON out of messy LLM output.
+"""DeFluff: pull valid JSON out of messy LLM output.
 
 Models often wrap JSON in prose or ```json fences, use single quotes, leave
 trailing commas, write True/None, add // comments, or get cut off mid-object.
 This tool finds the first JSON-looking block and repairs those faults.
 Standard library only.
 
-    python -m ai_toolkit.json_repair reply.txt
-    cat reply.txt | python -m ai_toolkit.json_repair - --compact
+    python -m ai_toolkit.defluff reply.txt
+    cat reply.txt | python -m ai_toolkit.defluff - --compact
 """
 import argparse
 import json
